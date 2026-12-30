@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "6fde87d820a2138b",
+        "id": "7e05b8d9910d76a4",
         "type": "tabs",
         "children": [
           {
-            "id": "162593c3e880520f",
+            "id": "a5c5e3c5babc722c",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "4.Archive/Artikel/AnOpen-Source, Low-Cost Apparatus for Conductivity.pdf"
+                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "AnOpen-Source, Low-Cost Apparatus for Conductivity"
+              "title": "Formulir UP - 2330511060"
             }
           }
         ]
@@ -97,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "4.Archive/Artikel/AnOpen-Source, Low-Cost Apparatus for Conductivity.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "4.Archive/Artikel/AnOpen-Source, Low-Cost Apparatus for Conductivity.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "4.Archive/Artikel/AnOpen-Source, Low-Cost Apparatus for Conductivity.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,6 +188,47 @@
   },
   "active": "47b4012d03354886",
   "lastOpenFiles": [
-    "1.Project/4.Ponder/Assumption/Laporan Perancangan Sensor EC Arduino.pdf"
+    "3.Resource/4.Express/Usulan Proposal/Administrasi/Sosialisasi_UP_Angkatan_2023.pdf",
+    "3.Resource/4.Express/Usulan Proposal/Administrasi",
+    "3.Resource/4.Express/Usulan Proposal/Administrasi/Gmail - Konfirmasi Pembayaran _ Payment Confirmation – Universitas Muhammadiyah Sukabumi.pdf",
+    "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
+    "1.Project/4.Ponder/Ide-4/Berita_dengan_QR.pdf",
+    "3.Resource/4.Express/Usulan Proposal/Area Cara kerja.md",
+    "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
+    "3.Resource/4.Express/Gantchart.md",
+    "3.Resource/4.Express/Usulan Proposal/4_Archive/New folder",
+    "3.Resource/4.Express/Usulan Proposal/4_Archive/Lampiran1 - Formulir Pendaftaran UP (1).docx",
+    "3.Resource/4.Express/Usulan Proposal/4_Archive",
+    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Penerapan Sistem Pendukung Keputusan (Decision Support System) di Sektor Pertanian.md",
+    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Berita.md",
+    "3.Resource/4.Express/Notes/Pengantar Pengendalian Hayati Penyakit Tanah.md",
+    "3.Resource/4.Express/Notes/Farm Management 7th Edition.md",
+    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/SISTEM IRIGASI CERDAS UNTUK PERTANIAN PERKOTAAN DI DEPOK.pdf",
+    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Wirless Sensor Network for Precission Agriculture.pdf",
+    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/SISTEM DETEKSI UNSUR HARA MIKRO ESSENSIAL Fe DAN Mn PADA TANAH UNTUK PENGEMBANGAN SISTEM PERTANIAN CERDAS DAN PRESISI.pdf",
+    "1.Project/4.Ponder/Ide-4/Ide 4.md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell- Kelompok Sumber Dasar (OpenCV & Python).md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell - Kelompok Sumber Terapan (PIV &amp; Pemodelan Sentrifugal Geoteknik).md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell - Kelompok Sumber Teknis (Otomatisasi PLAXIS &amp; Scripting Python).md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ide 3 - CitraDigital x Plaxis.md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Catatan - Analisis Geoteknik Menggunakan PLAXIS, Integrasi Spreadsheet, Python, dan OpenCV.md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-2/Ide 2 - Pariwisata.md",
+    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-1/Ide 1 - Peltier Coller.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-4-Gambaran-Umum-Penyelesaian-Masalah.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-5-Simpulan-Sementara.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-3-Metodologi-Penelitian.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-2-Studi-Pustaka.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-1-Pendahuluan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan/Penyusunan Laporan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Inventarisir.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 1.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/5. Fase - Pelaporan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/4. Fase - Pengolahan Data.md",
+    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081124.png",
+    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081048.png",
+    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081018.png",
+    "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081124.png",
+    "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081048.png",
+    "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081018.png"
   ]
 }

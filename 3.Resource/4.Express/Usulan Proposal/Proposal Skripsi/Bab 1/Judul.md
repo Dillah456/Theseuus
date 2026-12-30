@@ -1,0 +1,1 @@
+Pengembangan Sistem Smart Farming Berbasis Internet of Things dan Machine Learning pada Kegiatan Pertanian dan Peternakan di Lembur Sawah
