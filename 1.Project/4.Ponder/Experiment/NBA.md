@@ -1,0 +1,1 @@
+![[Pengolahan Data Sensor Secara Matematik.pdf]]

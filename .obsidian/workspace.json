@@ -20,12 +20,12 @@
             }
           },
           {
-            "id": "6a4c0538e146c702",
+            "id": "e621fba689bb9937",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
+                "file": "2.Area/2.Research-and-Development/BST_FARM/Desember/Laporan kegiatan 3012202.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -33,16 +33,16 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Gantchart"
+              "title": "Laporan kegiatan 3012202"
             }
           },
           {
-            "id": "67fea3eba8536153",
+            "id": "cd61c3c7484470d1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 2.md",
+                "file": "2.Area/2.Research-and-Development/BST_FARM/November/Laporan Kegiatan 18112026.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -50,16 +50,16 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Hasil Bimbingan - 2"
+              "title": "Laporan Kegiatan 18112026"
             }
           },
           {
-            "id": "a2512642cfab26d0",
+            "id": "920e09bc79e47a73",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
+                "file": "1.Project/4.Ponder/Assumption/Ringkasan kegiatan penelitian.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -67,7 +67,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1. Fase - Pra Persiapan"
+              "title": "Ringkasan kegiatan penelitian"
+            }
+          },
+          {
+            "id": "6a9f3766a8b7b9d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Masalah.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Batasan Masalah"
             }
           }
         ],
@@ -238,47 +255,47 @@
       "bases:Create new base": false
     }
   },
-  "active": "a2512642cfab26d0",
+  "active": "920e09bc79e47a73",
   "lastOpenFiles": [
+    "2.Area/2.Research-and-Development/BST_FARM/November/Laporan Kegiatan 18112026.md",
+    "2.Area/2.Research-and-Development/BST_FARM/Desember/Laporan kegiatan 3012202.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Masalah.md",
+    "1.Project/4.Ponder/Assumption/Ringkasan kegiatan penelitian.md",
+    "1.Project/4.Ponder/Experiment/D2A5.md",
+    "1.Project/4.Ponder/Experiment/NBA.md",
+    "1.Project/4.Ponder/Experiment/FAB.md",
+    "2.Area/2.Research-and-Development/BST_FARM/November/Laporan Kegiatan 17112026.md",
+    "2.Area/2.Research-and-Development/BST_FARM/Desember/Laporan Kegiatan 02122026.md",
+    "2.Area/2.Research-and-Development/BST_FARM/November/Laporan Kegiatan 02122026.md",
+    "1.Project/4.Ponder/Ide-4/DSS_Pertanian_dengan_QR.pdf",
+    "2.Area/2.Research-and-Development/BST_FARM/Desember/Perancangan.md",
+    "1.Project/4.Ponder/Assumption/Laporan Perancangan Sensor EC Arduino.pdf",
+    "4.Archive/94C99C20",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 2.md",
+    "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
+    "1.Project/4.Ponder/Assumption/Perbandingan_Studi.pdf",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/3. Fase - Pelakasanaan Penelitian.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/2. Fase - Persiapan.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/4. Fase - Pengolahan Data.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/5. Fase - Pelaporan.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
     "4.Archive/Database_Gulma.xlsx",
     "4.Archive/New Microsoft Excel Worksheet.xlsx",
     "4.Archive/Database_Peran_Senyawa_Aktif.xlsx",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 1/Question Listing.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Masalah.md",
     "4.Archive/~$Processing_Penelitian_2027.xlsx",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 2.md",
     "3.Resource/4.Express/Usulan Proposal/Template/BAB-3-Metodologi-Penelitian.md",
-    "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
     "3.Resource/4.Express/Usulan Proposal/Area Cara kerja.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Inventarisir.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 1.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan/Penyusunan Laporan.md",
     "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Pengertian.md",
     "2.Area/5.Economic/Studi Modulasi Hobi.md",
-    "3.Resource/2.Organize/Stress/2. Pembahasan Lanjut.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Draft  - BAB III METODOLOGI PENELITIAN.md",
-    "3.Resource/1.Capture/Islam/05082025.md",
-    "3.Resource/2.Organize/Psi - Mash Kyrielight/Mnemonic Device.md",
     "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
     "3.Resource/4.Express/Usulan Proposal/Administrasi/Sosialisasi_UP_Angkatan_2023.pdf",
-    "3.Resource/4.Express/Usulan Proposal/Administrasi",
-    "3.Resource/4.Express/Usulan Proposal/Administrasi/Gmail - Konfirmasi Pembayaran _ Payment Confirmation – Universitas Muhammadiyah Sukabumi.pdf",
-    "1.Project/4.Ponder/Ide-4/Berita_dengan_QR.pdf",
-    "3.Resource/4.Express/Gantchart.md",
-    "3.Resource/4.Express/Usulan Proposal/4_Archive/New folder",
-    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Penerapan Sistem Pendukung Keputusan (Decision Support System) di Sektor Pertanian.md",
-    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Berita.md",
-    "3.Resource/4.Express/Notes/Pengantar Pengendalian Hayati Penyakit Tanah.md",
-    "3.Resource/4.Express/Notes/Farm Management 7th Edition.md",
-    "1.Project/4.Ponder/Ide-4/Ide 4.md",
-    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081124.png",
-    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081048.png",
-    "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081018.png",
+    "2.Area/2.Research-and-Development/BST_FARM/November/Pasted image 20261128081124.png",
+    "2.Area/2.Research-and-Development/BST_FARM/November/Pasted image 20261128081048.png",
+    "2.Area/2.Research-and-Development/BST_FARM/November/Pasted image 20261128081018.png",
     "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081124.png",
     "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081048.png",
     "3.Resource/1.Capture/Laporan Kegiatan/November/Pasted image 20261128081018.png"
