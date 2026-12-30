@@ -10,16 +10,68 @@
           {
             "id": "a5c5e3c5babc722c",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "pdf",
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "6a4c0538e146c702",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf"
+                "file": "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-file-text",
-              "title": "Formulir UP - 2330511060"
+              "icon": "lucide-file",
+              "title": "Gantchart"
+            }
+          },
+          {
+            "id": "67fea3eba8536153",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Hasil Bimbingan - 2"
+            }
+          },
+          {
+            "id": "a2512642cfab26d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1. Fase - Pra Persiapan"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -97,7 +149,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +168,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +211,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
+                "file": "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -186,44 +238,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "47b4012d03354886",
+  "active": "a2512642cfab26d0",
   "lastOpenFiles": [
+    "4.Archive/Database_Gulma.xlsx",
+    "4.Archive/New Microsoft Excel Worksheet.xlsx",
+    "4.Archive/Database_Peran_Senyawa_Aktif.xlsx",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 1/Question Listing.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/1. Fase - Pra Persiapan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Masalah.md",
+    "4.Archive/~$Processing_Penelitian_2027.xlsx",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 2.md",
+    "3.Resource/4.Express/Usulan Proposal/Template/BAB-3-Metodologi-Penelitian.md",
+    "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
+    "3.Resource/4.Express/Usulan Proposal/Area Cara kerja.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Inventarisir.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 1.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan/Penyusunan Laporan.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 2/Process/Batasan Pengertian.md",
+    "2.Area/5.Economic/Studi Modulasi Hobi.md",
+    "3.Resource/2.Organize/Stress/2. Pembahasan Lanjut.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Draft  - BAB III METODOLOGI PENELITIAN.md",
+    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/3. Fase - Pelakasanaan Penelitian.md",
+    "3.Resource/1.Capture/Islam/05082025.md",
+    "3.Resource/2.Organize/Psi - Mash Kyrielight/Mnemonic Device.md",
+    "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
     "3.Resource/4.Express/Usulan Proposal/Administrasi/Sosialisasi_UP_Angkatan_2023.pdf",
     "3.Resource/4.Express/Usulan Proposal/Administrasi",
     "3.Resource/4.Express/Usulan Proposal/Administrasi/Gmail - Konfirmasi Pembayaran _ Payment Confirmation – Universitas Muhammadiyah Sukabumi.pdf",
-    "3.Resource/4.Express/Usulan Proposal/Administrasi/Formulir UP - 2330511060.pdf",
     "1.Project/4.Ponder/Ide-4/Berita_dengan_QR.pdf",
-    "3.Resource/4.Express/Usulan Proposal/Area Cara kerja.md",
-    "3.Resource/4.Express/Usulan Proposal/Gantchart.md",
     "3.Resource/4.Express/Gantchart.md",
     "3.Resource/4.Express/Usulan Proposal/4_Archive/New folder",
     "3.Resource/4.Express/Usulan Proposal/4_Archive/Lampiran1 - Formulir Pendaftaran UP (1).docx",
-    "3.Resource/4.Express/Usulan Proposal/4_Archive",
     "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Penerapan Sistem Pendukung Keputusan (Decision Support System) di Sektor Pertanian.md",
     "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Read Phase/Berita.md",
     "3.Resource/4.Express/Notes/Pengantar Pengendalian Hayati Penyakit Tanah.md",
     "3.Resource/4.Express/Notes/Farm Management 7th Edition.md",
-    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/SISTEM IRIGASI CERDAS UNTUK PERTANIAN PERKOTAAN DI DEPOK.pdf",
-    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/Wirless Sensor Network for Precission Agriculture.pdf",
-    "3.Resource/4.Express/Usulan Proposal/3_Resource/Herik_Sugeru/SISTEM DETEKSI UNSUR HARA MIKRO ESSENSIAL Fe DAN Mn PADA TANAH UNTUK PENGEMBANGAN SISTEM PERTANIAN CERDAS DAN PRESISI.pdf",
     "1.Project/4.Ponder/Ide-4/Ide 4.md",
     "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell- Kelompok Sumber Dasar (OpenCV & Python).md",
     "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell - Kelompok Sumber Terapan (PIV &amp; Pemodelan Sentrifugal Geoteknik).md",
-    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ringkasan Metode Cornell - Kelompok Sumber Teknis (Otomatisasi PLAXIS &amp; Scripting Python).md",
-    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Ide 3 - CitraDigital x Plaxis.md",
-    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-3/Catatan - Analisis Geoteknik Menggunakan PLAXIS, Integrasi Spreadsheet, Python, dan OpenCV.md",
-    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-2/Ide 2 - Pariwisata.md",
-    "3.Resource/4.Express/Usulan Proposal/2_Area/Ide/Ide-1/Ide 1 - Peltier Coller.md",
-    "3.Resource/4.Express/Usulan Proposal/Template/BAB-4-Gambaran-Umum-Penyelesaian-Masalah.md",
-    "3.Resource/4.Express/Usulan Proposal/Template/BAB-5-Simpulan-Sementara.md",
-    "3.Resource/4.Express/Usulan Proposal/Template/BAB-3-Metodologi-Penelitian.md",
-    "3.Resource/4.Express/Usulan Proposal/Template/BAB-2-Studi-Pustaka.md",
-    "3.Resource/4.Express/Usulan Proposal/Template/BAB-1-Pendahuluan.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan/Penyusunan Laporan.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Inventarisir.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 4/Laporan-Eksekutif/Hasil Bimbingan - 1.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/5. Fase - Pelaporan.md",
-    "3.Resource/4.Express/Usulan Proposal/Proposal Skripsi/Bab 3/Process/4. Fase - Pengolahan Data.md",
     "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081124.png",
     "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081048.png",
     "3.Resource/1.Capture/BST_FARM/November/Pasted image 20261128081018.png",

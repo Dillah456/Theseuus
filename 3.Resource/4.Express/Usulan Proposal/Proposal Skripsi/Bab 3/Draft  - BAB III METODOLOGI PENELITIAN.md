@@ -58,3 +58,4 @@ Pengumpula
 ## 3.4 Lokasi dan Objek Penelitian
 
 ## 3.5 Jadwal Penelitian
+![[Gantchart]]
